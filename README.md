@@ -10,11 +10,26 @@ Les badgeages sont enregistrés, et les statistiques sont accessible sur un serv
 L'appareil est complètement autonome et n'est relié a rien si ce n'est son alimentation électrique.  
 L'appareil n'enregistre que des identifiants de badge (nécessaire pour déterminer les visiteurs uniques), et n'a pas accès aux données personnelles (nom du porteur du badge par exemple).  
 
+![Badgeur](documentation/images/photo.jpg)
 
 ## Fonctionnement 
 Au badgeage, un musique aléatoire (parmi 4 pour l’instant) est jouée.  
 Il y a un « anti-passback », qui inhibe le badgeage pendant 1h pour chaque badge.  
 Discriminant de badge : identifiant à n chiffres sur un bloc de m octets (cas des badges des salariés du site du FabLab).  
+
+## Assemblage
+
+Les différents éléments (carte Rpi Pico 2W, modules NFC, RTC, alimentation, ...) sont intégrés sur 2 cartes carte à souder [Upesy](https://www.upesy.fr/products/upesy-protoboard-breadboard-medium).
+
+Le microcontroleur est assemblé sur une carte via 2 header Dupont de 20 pins.  
+Les modules sont connectés à l'autre carte via des connecteurs JST.  
+Les deux cartes sont reliées entre elles par des fils soudés.  
+
+## Boitier
+
+Le boitier est fabriqué par impression 3D sur mesure, avec une façade avant en Plexiglas : [boitier document FreeCad](casing/casing_lecteur_badge.FCStd).  
+Les éléments sont assemblés par vis et inserts (sertis à chaud).  
+![3D view](casing/view.png)
 
 ## Restitution des données
 
