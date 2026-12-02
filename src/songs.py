@@ -28,6 +28,31 @@ Croche_pointee = 0.75
 Croche = 0.5
 Double_croche = 0.25
 
+misirlou = [
+    ('C4', 1.5), # do noire pointée
+    ('C#4', 0.5), # do dièse croche
+    ('E4', 1), # mi noire
+    ('F4', 1), # fa noire
+    ('G4', 1.5), # sol noire pointée
+    ('G#4', 0.5), # sol dièse croche
+    ('B4', 1), # si noire
+    ('G#4', 1), # la noire
+    ('G4', 4), # sol ronde
+    
+    ('R', 4),
+    ('G4', 1),
+    ('F4', 0.5),
+    ('G4', 0.5),
+    ('F4', 1),
+    ('E4', 1),
+    ('F4', 1),
+    ('E4', 0.5),
+    ('F4', 0.5),
+    ('E4', 1),
+    ('C#4', 1),
+    ('C4', 4)
+]
+
 cancan = [
     ('D4', 1),  # re
     ('D4', 1), # re
@@ -99,6 +124,7 @@ imperial_march = [
 ]
 
 songs = [ # (song, tempo)
+    (misirlou, 180),
     (cancan, 180),
     (le_bon_la_brute, 104),
     (marseillaise, 104),
